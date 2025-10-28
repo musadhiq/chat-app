@@ -121,7 +121,6 @@ const ChatWindow = () => {
         </div>
       </div>
 
-      {/* Messages Container */}
       <div className="flex-1 overflow-y-auto p-6 space-y-4 bg-linear-to-b from-gray-900 to-gray-800 custom-scrollbar">
         {isLoading ? (
           <div className="flex items-center justify-center h-full">
@@ -160,7 +159,6 @@ const ChatWindow = () => {
         )}
       </div>
 
-      {/* Input Area */}
       <div className="bg-gray-800 border-t border-gray-700 p-4">
         <div className="flex items-end space-x-3">
           <div className="flex-1 bg-gray-700 rounded-2xl px-4 py-2 focus-within:ring-2 focus-within:ring-blue-500 transition-all">
