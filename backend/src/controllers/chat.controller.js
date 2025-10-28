@@ -21,13 +21,11 @@ export const getChatHistory = async (req, res) => {
 export const getUsers = async (req, res) => {
   const userId = req.user.id;
 
-  // Get all other users
   const users = await prisma.user.findMany({
     where: { id: { not: userId } },
     select: {
       id: true,
       username: true,
-      // Get last message exchanged with the current user
       sentMessages: {
         where: { receiverId: userId },
         orderBy: { createdAt: "desc" },
